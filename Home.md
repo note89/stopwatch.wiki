@@ -7,3 +7,8 @@ http://gionkunz.github.io/chartist-js/
 
 Colors for flatdesign
 http://flatuicolors.com/
+
+<h2>How to run StopWatch</h2>
+* Install the mean stack (build node from source)
+* run <pre> cpu$node server.js </pre>
+* localhost:3000 should now show you the site
