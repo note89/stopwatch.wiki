@@ -11,6 +11,9 @@ http://flatuicolors.com/
 Text pairing
 http://fontpair.co/
 
+Preformans links 
+http://www.perf.rocks/
+
 <h2>How to run StopWatch</h2>
 * Install the mean stack (build node from source)
 * run <pre> cpu$node server.js </pre>
